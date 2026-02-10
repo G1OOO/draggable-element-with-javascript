@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    background-color: #f0f0f0;
+}
+
+#dragBox {
+    width: 150px;
+    height: 150px;
+    background-color: #d1b3ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: grab;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    user-select: none;
+    font-family: sans-serif;
+    font-weight: bold;
+    color: #4a148c;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#dragBox:active {
+    cursor: grabbing;
+}
